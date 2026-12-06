@@ -6,9 +6,6 @@
 
 <img src="divider.svg" width="100%" />
 
-<!-- <p align="center">
-  <img src="https://skillicons.dev/icons?i=rust,go,ts,bash,linux&theme=dark" />
-</p> -->
 <p align="center">
   <img src="https://img.shields.io/badge/Rust-0a0a0c?style=for-the-badge&logo=rust&logoColor=ff1a3c" />
   <img src="https://img.shields.io/badge/Go-0a0a0c?style=for-the-badge&logo=go&logoColor=ff1a3c" />
@@ -19,15 +16,8 @@
 
 <img src="divider.svg" width="100%" />
 
-<!-- <p align="center">
-  <a href="https://journal.dem0nk.com/"><img src="blog.svg" /></a>
-  <a href="https://www.linkedin.com/in/akshay-sethuraman/"><img src="linkedin.svg" /></a>
-  <a href="https://app.hackthebox.com/public/users/1773939"><img src="hackthebox.svg" /></a>
-</p> -->
 <p align="center">
-  <a href="https://journal.dem0nk.com/"><img src="https://cdn.simpleicons.org/rss/ff1a3c" height="32" /></a>
-  &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/akshay-sethuraman/"><img src="linkedin-icon.svg" height="32" /></a>
-  &nbsp;&nbsp;
-  <a href="https://app.hackthebox.com/public/users/1773939"><img src="https://cdn.simpleicons.org/hackthebox/ff1a3c" height="32" /></a>
+  <a href="https://journal.dem0nk.com/"><img src="https://img.shields.io/badge/-0a0a0c?style=for-the-badge&logo=data:image%2Fsvg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmYxYTNjIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMiA0IEg5IGEzIDMgMCAwIDEgMyAzIFYyMSBhMiAyIDAgMCAwIC0yIC0yIEgyIFoiLz48cGF0aCBkPSJNMjIgNCBIMTUgYTMgMyAwIDAgMCAtMyAzIFYyMSBhMiAyIDAgMCAxIDIgLTIgSDIyIFoiLz48L3N2Zz4%3D" height="40" /></a>
+  <a href="https://www.linkedin.com/in/akshay-sethuraman/"><img src="https://img.shields.io/badge/-0a0a0c?style=for-the-badge&logo=data:image%2Fsvg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmYxYTNjIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSIyIiB5PSI3IiB3aWR0aD0iMjAiIGhlaWdodD0iMTQiIHJ4PSIyIi8%2BPHBhdGggZD0iTTggNyBWNCBIMTYgVjciLz48cGF0aCBkPSJNMiAxMyBIMjIiLz48L3N2Zz4%3D" height="40" /></a>
+  <a href="https://app.hackthebox.com/public/users/1773939"><img src="https://img.shields.io/badge/-0a0a0c?style=for-the-badge&logo=hackthebox&logoColor=ff1a3c" height="40" /></a>
 </p>
